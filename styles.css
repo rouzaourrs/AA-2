@@ -1,0 +1,18 @@
+
+nav {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+    }
+    nav a {
+      margin-left: 15px;
+      text-decoration: none;
+      color: hotpink;
+    }
+h2 {
+    color: hotpink;
+}
+
+h1 {
+    color: #E01483;
+}
